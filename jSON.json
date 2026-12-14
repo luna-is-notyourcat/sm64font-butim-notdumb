@@ -1,0 +1,20 @@
+{
+  "name": "Mario64",
+  "description": "SM64 TTF",
+  "author": "luna",
+  "version": "1.0.0",
+  "fonts": {
+    "regular": {
+      "url": "https://githubusercontent.com"
+    },
+    "medium": {
+      "url": "https://githubusercontent.com"
+    },
+    "semibold": {
+      "url": "https://githubusercontent.com"
+    },
+    "bold": {
+      "url": "https://githubusercontent.com"
+    }
+  }
+}
